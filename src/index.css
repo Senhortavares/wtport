@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050816;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glitch {
+  position: relative;
+  color: white;
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 0 cyan, -2px 0 red; }
+  20% { text-shadow: -2px 0 cyan, 2px 0 red; }
+  40% { text-shadow: 2px 2px cyan, -2px -2px red; }
+  60% { text-shadow: -2px -2px cyan, 2px 2px red; }
+  80% { text-shadow: 2px 0 cyan, -2px 0 red; }
+  100% { text-shadow: 0 0 transparent; }
+}
