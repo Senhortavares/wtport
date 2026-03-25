@@ -51,7 +51,7 @@ export default function Curriculo() {
             </div>
             <h4 className="text-base font-bold sm:text-lg">Habilidades</h4>
             <p className="mt-2 text-sm leading-6 text-slate-300">
-              HTML, CSS, JavaScript, React, TypeScript, manutenção, formatação,
+              Dev Front, manutenção, formatação,
               criação de sites e suporte remoto.
             </p>
           </div>
